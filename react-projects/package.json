@@ -1,5 +1,6 @@
 {
   "name": "react-projects",
+  "homepage": "https://team-tasks-manager-01.vercel.app",
   "private": true,
   "version": "0.0.0",
   "type": "module",
