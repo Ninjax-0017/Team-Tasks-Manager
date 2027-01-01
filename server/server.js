@@ -7,6 +7,7 @@ const taskRoutes = require('./routes/taskRoutes');
 const app = express();
 const PORT = process.env.PORT || 5000;
 
+// changed CORS call
 app.use(cors({ origin: process.env.CLIENT_URL })); // allow the React app to call us
 app.use(express.json()); // lets us read req.body
 app.use('/api/tasks', taskRoutes);
