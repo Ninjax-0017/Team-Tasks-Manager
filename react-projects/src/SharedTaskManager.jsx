@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 
 /* ---- Data layer: talks to the Express backend in /server ---- */
-const API = "http://localhost:5000/api/tasks";
+const API = import.meta.env.VITE_API_URL || "http://localhost:5000/api/tasks";
 
 async function request(path = "", method = "GET", body) {
   const res = await fetch(API + path, {
