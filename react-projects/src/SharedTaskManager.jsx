@@ -96,7 +96,7 @@ export default function SharedTaskManager() {
     <div className="min-h-screen bg-slate-100 dark:bg-indigo-950 p-6 text-white-900 dark:text-white">
       <header className="flex flex-wrap items-center justify-between gap-3">
         <h1 className="text-[20px] font-bold w-40 text-center">Team Tasks Manager</h1>
-        <label className="inline-block text-lg font-medium text-slate-700 dark:text-slate-300 ml-406.5 mt-4.5" htmlFor="priority">
+        <label className="inline-block text-lg font-medium text-slate-700 dark:text-slate-300 ml-auto mt-4.5" htmlFor="priority">
           Priority
         </label>
         <input
