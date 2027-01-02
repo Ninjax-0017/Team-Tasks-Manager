@@ -13,6 +13,6 @@ app.use(express.json()); // lets us read req.body
 app.use('/api/tasks', taskRoutes);
 
 // Connect to the database first, then start the server
-connectDB().then(() => {
+connectDB();
   app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
-});
+
