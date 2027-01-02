@@ -201,7 +201,7 @@ export default function SharedTaskManager() {
                       </button>
                     )}
                     <button
-                      className={(confirmId === t.id ? "bg-red-700 text-white ml-auto p-3 rounded-3xl" : "small + ml-auto bg-red-800 px-10.25 py-3 rounded-3xl")}
+                      className={(confirmId === t.id ? "bg-red-700 text-white ml-auto p-3 rounded-3xl cursor-pointer" : "small + ml-auto bg-red-800 px-10.25 py-3 rounded-3xl cursor-pointer")}
                       onClick={() => (confirmId === t.id ? remove(t.id) : setConfirmId(t.id))}
                       onBlur={() => setConfirmId(null)}
                     >
